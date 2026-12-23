@@ -33,7 +33,6 @@ cask "macwhisper"                           # Speech recognition tool
 cask "obsidian"                             # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "oversight"                            # Monitors computer mic and webcam
 cask "piezo"                                # Audio recording application
-cask "postman"                              # Collaboration platform for API development
 cask "tunnelbear"                           # VPN client for secure internet access and private browsing
 cask "vlc"                                  # Multimedia player
 cask "warp"                                 # Rust-based terminal
