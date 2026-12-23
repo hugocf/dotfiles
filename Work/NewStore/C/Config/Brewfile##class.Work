@@ -10,7 +10,7 @@ brew "uv"                                       # Extremely fast Python package 
 brew "watchman"                                 # Watch files and take action when they change
 
 cask "dbeaver-community"                        # Universal database tool and SQL client
-cask "docker"                                   # App to build and share containerised applications and microservices
+cask "docker-desktop"                           # App to build and share containerised applications and microservices
 cask "tuple"                                    # Remote pair programming app
 
 vscode "amazonwebservices.aws-toolkit-vscode"   # Including CodeCatalyst, Infrastructure Composer, and support for Lambda, S3, CloudWatch Logs, CloudFormation, and many other services.
