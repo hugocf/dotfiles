@@ -21,6 +21,7 @@ cask "codex"                                # OpenAI's coding agent that runs in
 cask "chatgpt"                              # OpenAI's official ChatGPT desktop app
 cask "claude"                               # Anthropic's official Claude AI desktop app
 cask "claude-code"                          # Terminal-based AI coding assistant
+cask "claude-duet"                          # Anthropic's AI agent desktop app
 
 cask "around"                               # Video calls designed for energy, ideas and action
 cask "discord"                              # Voice and text chat software
