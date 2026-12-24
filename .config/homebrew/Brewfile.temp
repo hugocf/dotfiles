@@ -38,11 +38,10 @@ cask "tunnelbear"                           # VPN client for secure internet acc
 cask "vlc"                                  # Multimedia player
 cask "warp"                                 # Rust-based terminal
 
-mas "Randomness", id: 673815312             # Instantly generate random passwords, numbers, colors, coin flips, card picks, and dice rolls.
-mas "Sim Daltonism", id: 693112260          # Sim Daltonism lets you visualize colors as they are perceived with various types of color blindness.
-mas "Exporter", id: 1099120373              # Export notes from Notes.app [to Markdown]
-mas "GarageBand", id: 682658836             # GarageBand is the easiest way to create a great-sounding song on your Mac.
 mas "Hush", id: 1544743900                  # Safari extension to browse the web free of nags to accept cookies or privacy invasive tracking.
 mas "Just Focus", id: 1142151959            # JustFocus is a simple rest reminder [menu bar Pomodoro timer]
+mas "Randomness", id: 673815312             # Instantly generate random passwords, numbers, colors, coin flips, card picks, and dice rolls.
+mas "Sim Daltonism", id: 693112260          # Sim Daltonism lets you visualize colors as they are perceived with various types of color blindness.
+mas "Vinegar", id: 1591303229               # Vinegar is a Safari extension that replaces the YouTube player with a minimal HTML video tag.
 
 vscode "gera2ld.markmap-vscode"             # Visualize your markdown in VSCode

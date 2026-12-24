@@ -49,6 +49,10 @@ cask "thingsmacsandboxhelper"               # Helper application for Things [HF:
 cask "typora"                               # Configurable document editor that supports Markdown
 cask "visual-studio-code"                   # Open-source code editor
 
+mas "GarageBand", id: 682658836             # GarageBand is the easiest way to create a great-sounding song on your Mac.
+mas "iMovie", id: 408981434                 # iMovie lets you create Hollywood-style trailers and beautiful movies like never before.
+mas "Knockoff", id: 6788401939              # Amazon is flooded with trademark-squat "brands"
+mas "Obsidian Web Clipper", id: 6720708363  # Bring the web to your personal knowledge base. Save content to your Obsidian vault so you always have access to it, even offline.
 mas "Streaks", id: 963034692                # STREAKS. The to-do list that helps you form good habits.
 mas "The Unarchiver", id: 425424353         # The Unarchiver is a small and easy to use program that can unarchive many different kinds of archive files. It will open common formats such as Zip, RAR (includ…
 mas "Things", id: 904280696                 # Get things done! The award-winning Things app helps you plan your day, manage your projects, and make real progress toward your goals.
