@@ -1,4 +1,7 @@
 
+[C/Code/Shell/ai-toolkit.git]
+checkout = git clone 'git@github.com:hugocf/ai-toolkit.git' 'ai-toolkit.git'
+
 [C/Code/Shell/dotfiles.git]
 checkout = git clone 'git@github.com:hugocf/dotfiles.git' 'dotfiles.git'
 
