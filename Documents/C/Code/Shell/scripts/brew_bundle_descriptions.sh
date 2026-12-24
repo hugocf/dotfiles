@@ -59,9 +59,9 @@ mas_info() {
     local id="$1"
     local url_local url_english
 
-    url_local=$(mas info "$id" | grep "From:" | cut -d' ' -f2)
+    url_local=$(mas info "$id" | grep "From" | cut -d' ' -f3)
     url_english=${url_local//\/pt\//\/us\/}
-    curl --silent "$url_english" | grep '<meta name="description" content="' | cut -d'"' -f4
+    curl --silent "$url_english" | grep '"@type":"SoftwareApplication"' | jq -r '.description | split("\n")[0]'
 }
 
 process_vscode() {
