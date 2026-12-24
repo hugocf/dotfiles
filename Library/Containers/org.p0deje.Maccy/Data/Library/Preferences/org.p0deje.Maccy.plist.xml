@@ -30,13 +30,13 @@
 	<integer>119693290</integer>
 	<key>enabledPasteboardTypes</key>
 	<array>
-		<string>public.heic</string>
-		<string>public.rtf</string>
-		<string>public.jpeg</string>
-		<string>public.html</string>
 		<string>public.tiff</string>
+		<string>public.html</string>
+		<string>public.rtf</string>
 		<string>public.png</string>
+		<string>public.jpeg</string>
 		<string>public.utf8-plain-text</string>
+		<string>public.heic</string>
 	</array>
 	<key>historySize</key>
 	<integer>200</integer>
@@ -84,7 +84,7 @@
 	<key>pasteByDefault</key>
 	<true/>
 	<key>pinOrder</key>
-	<string>{"pins":["s","b","e","k","u","o"]}</string>
+	<string>{"pins":["e","g","r","y","i"]}</string>
 	<key>previewWidth</key>
 	<real>400</real>
 	<key>searchMode</key>
