@@ -40,7 +40,6 @@ cask "warp"                                 # Rust-based terminal
 
 mas "Hush", id: 1544743900                  # Safari extension to browse the web free of nags to accept cookies or privacy invasive tracking.
 mas "Just Focus", id: 1142151959            # JustFocus is a simple rest reminder [menu bar Pomodoro timer]
-mas "Randomness", id: 673815312             # Instantly generate random passwords, numbers, colors, coin flips, card picks, and dice rolls.
 mas "Sim Daltonism", id: 693112260          # Sim Daltonism lets you visualize colors as they are perceived with various types of color blindness.
 mas "Vinegar", id: 1591303229               # Vinegar is a Safari extension that replaces the YouTube player with a minimal HTML video tag.
 
